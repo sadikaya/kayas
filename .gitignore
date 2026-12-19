@@ -1,0 +1,5 @@
+.cloudflare/
+node_modules/
+.env*
+# full-size crest original, kept local
+source/

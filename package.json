@@ -1,0 +1,6 @@
+{
+  "name": "kayas",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "cf deploy public" }
+}

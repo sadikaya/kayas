@@ -10,4 +10,4 @@ Preview locally:
 
 Then open http://localhost:8931.
 
-The site is meant to be hosted as static assets on Cloudflare Workers.
+Deploy to Cloudflare with `cf deploy public`. The forwarding from www.kayas.dk is a redirect rule on the domain in Cloudflare, not part of this repo.

@@ -13,7 +13,7 @@
 @media(max-height:500px){:root{--crest:58svh}}
 *{box-sizing:border-box;margin:0}
 html{background:var(--navy)}
-body{min-height:100svh;display:flex;flex-direction:column;overflow-x:clip;
+body{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow-x:clip;
 background:url(/mountains.svg) 50% 100%/auto 26svh repeat-x,linear-gradient(#1b2140,#4a2648 34%,#a3263a 68%,#c9503f) no-repeat var(--navy)}
 main{flex:1;display:flex;flex-direction:column;position:relative;overflow:clip}
 .sky{flex:1;display:grid;place-items:center;align-content:center;gap:24px;padding-inline:20px}
@@ -21,6 +21,7 @@ h1{font:400 18px/1.4 Georgia,serif;color:#fbeccb;text-align:center;text-wrap:bal
 a:focus-visible{outline:2px solid #f3cd78;outline-offset:8px}
 .crest{position:relative;height:var(--crest);aspect-ratio:1320/1618}
 .crest img{position:relative;z-index:2;display:block;width:100%;height:100%}
+.note{position:absolute;inset:auto 0 0;z-index:3;padding:0 16px max(10px,env(safe-area-inset-bottom));font:12px/1.4 Georgia,serif;color:#fbeccb;text-align:center}
 </style>
 </head>
 <body>
@@ -32,5 +33,6 @@ a:focus-visible{outline:2px solid #f3cd78;outline-offset:8px}
 <h1>This page does not exist. Click the crest to go to the front page.</h1>
 </div>
 </main>
+<footer class="note">Visits are counted with Cloudflare Web Analytics, without cookies.</footer>
 </body>
 </html>

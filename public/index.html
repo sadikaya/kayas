@@ -29,7 +29,9 @@ main{flex:1;display:flex;flex-direction:column;position:relative;overflow:clip}
 .crest{position:relative;height:var(--crest);aspect-ratio:1320/1618}
 .crest img{position:relative;z-index:2;display:block;width:100%;height:100%}
 .note{position:absolute;inset:auto 0 0;z-index:3;padding:0 16px max(10px,env(safe-area-inset-bottom));font:12px/1.4 Georgia,serif;color:#fbeccb;text-align:center}
+.note a{color:inherit;text-underline-offset:3px}
 </style>
+<script defer src="/track.js"></script>
 </head>
 <body>
 <main>
@@ -39,6 +41,6 @@ main{flex:1;display:flex;flex-direction:column;position:relative;overflow:clip}
 </div>
 </div>
 </main>
-<footer class="note">Visits are counted with Cloudflare Web Analytics, without cookies.</footer>
+<footer class="note">Visits are counted without cookies. <a href="/privacy">Privacy</a></footer>
 </body>
 </html>

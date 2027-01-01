@@ -1,6 +1,6 @@
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
-  Content-Security-Policy: default-src 'self'; script-src 'self'; connect-src https://collect.analytics.tools.scalable.dk; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self'; connect-src https://read.flags.tools.scalable.dk/kayas.dk/ https://collect.analytics.tools.scalable.dk; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'
 /*.webp
   Cache-Control: public, max-age=86400
